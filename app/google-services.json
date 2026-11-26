@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "538367345798",
+    "project_id": "curify-app",
+    "storage_bucket": "curify-app.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:538367345798:android:473c3f3465f731e43e7d07",
+        "android_client_info": {
+          "package_name": "com.saim.curify"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyAoJJ_I-YC7c7UTz2MDqe3pTyuIzLtEPDc"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}

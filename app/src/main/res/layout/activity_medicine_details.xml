@@ -1,0 +1,139 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:padding="16dp">
+
+    <!-- TITLE -->
+    <TextView
+        android:id="@+id/textView26"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="Medicine Details"
+        android:textSize="22sp"
+        android:textStyle="bold"
+        android:layout_marginTop="16dp"
+        app:layout_constraintTop_toTopOf="parent"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintEnd_toEndOf="parent"/>
+
+    <!-- IMAGE -->
+    <ImageView
+        android:id="@+id/medicon"
+        android:layout_width="0dp"
+        android:layout_height="220dp"
+        android:layout_marginTop="20dp"
+        android:scaleType="centerCrop"
+        app:layout_constraintTop_toBottomOf="@id/textView26"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:srcCompat="@drawable/logo_curify" />
+
+    <!-- Medicine Name -->
+    <TextView
+        android:id="@+id/medname"
+        android:layout_width="0dp"
+        android:layout_height="wrap_content"
+        android:text="Title"
+        android:textSize="20sp"
+        android:textStyle="bold"
+        android:layout_marginTop="20dp"
+        app:layout_constraintTop_toBottomOf="@id/medicon"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintEnd_toEndOf="parent"/>
+
+    <!-- Weight -->
+    <TextView
+        android:id="@+id/medweight"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="120ml"
+        android:textSize="16sp"
+        android:layout_marginTop="6dp"
+        app:layout_constraintTop_toBottomOf="@id/medname"
+        app:layout_constraintStart_toStartOf="@id/medname"/>
+
+    <!-- Quantity minus -->
+    <ImageView
+        android:id="@+id/minus"
+        android:layout_width="32dp"
+        android:layout_height="32dp"
+        android:layout_marginTop="14dp"
+        android:layout_marginStart="0dp"
+        app:layout_constraintTop_toBottomOf="@id/medweight"
+        app:layout_constraintStart_toStartOf="parent"
+        app:srcCompat="@drawable/minus" />
+
+    <!-- Quantity number -->
+    <TextView
+        android:id="@+id/inputquantity"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="1"
+        android:textSize="20sp"
+        android:layout_marginStart="16dp"
+        app:layout_constraintStart_toEndOf="@id/minus"
+        app:layout_constraintTop_toTopOf="@id/minus"
+        app:layout_constraintBottom_toBottomOf="@id/minus" />
+
+    <!-- Quantity plus -->
+    <ImageView
+        android:id="@+id/plus"
+        android:layout_width="32dp"
+        android:layout_height="32dp"
+        android:layout_marginStart="16dp"
+        app:layout_constraintStart_toEndOf="@id/inputquantity"
+        app:layout_constraintTop_toTopOf="@id/minus"
+        app:layout_constraintBottom_toBottomOf="@id/minus"
+        app:srcCompat="@drawable/plus" />
+
+    <!-- Description label -->
+    <TextView
+        android:id="@+id/textdesc"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="Description"
+        android:textSize="18sp"
+        android:textStyle="bold"
+        android:layout_marginTop="25dp"
+        app:layout_constraintTop_toBottomOf="@id/minus"
+        app:layout_constraintStart_toStartOf="parent" />
+
+    <!-- Description text -->
+    <TextView
+        android:id="@+id/meddesc"
+        android:layout_width="0dp"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="6dp"
+        android:textSize="15sp"
+        app:layout_constraintTop_toBottomOf="@id/textdesc"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintEnd_toEndOf="parent" />
+
+    <!-- Add to cart icon -->
+    <ImageView
+        android:id="@+id/imageView17"
+        android:layout_width="28dp"
+        android:layout_height="28dp"
+        android:layout_marginBottom="24dp"
+        app:srcCompat="@drawable/addtocart"
+        app:layout_constraintBottom_toBottomOf="parent"
+        app:layout_constraintStart_toStartOf="parent"/>
+
+    <!-- Buy Now -->
+    <Button
+        android:id="@+id/signbtn"
+        android:layout_width="0dp"
+        android:layout_height="55dp"
+        android:text="Buy Now"
+        android:textSize="18sp"
+        android:backgroundTint="#0D9AB6"
+        android:layout_marginStart="16dp"
+        android:layout_marginBottom="16dp"
+        app:layout_constraintStart_toEndOf="@id/imageView17"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintBottom_toBottomOf="parent"/>
+
+</androidx.constraintlayout.widget.ConstraintLayout>

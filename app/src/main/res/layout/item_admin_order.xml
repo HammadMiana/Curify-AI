@@ -1,0 +1,97 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:orientation="vertical"
+    android:padding="16dp"
+    android:background="#E9F4EF"
+    android:layout_marginBottom="12dp"
+    android:elevation="4dp">
+
+    <TextView
+        android:id="@+id/orderId"
+        android:text="Order ID:"
+        android:textSize="16sp"
+        android:textStyle="bold"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"/>
+
+    <TextView
+        android:id="@+id/username"
+        android:text="Customer:"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"/>
+
+    <TextView
+        android:id="@+id/amount"
+        android:text="PKR 0"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"/>
+
+    <TextView
+        android:id="@+id/status"
+        android:text="Pending"
+        android:textStyle="italic"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"/>
+
+    <!-- ✅ TRACKING BUTTONS (FINAL PROFESSIONAL SET) -->
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="horizontal"
+        android:layout_marginTop="10dp"
+        android:gravity="end">
+
+        <Button
+            android:id="@+id/acceptBtn"
+            android:text="Accept"
+            android:textColor="#FFFFFF"
+            android:background="#1F8A70"
+            android:padding="10dp"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"/>
+
+        <Button
+            android:id="@+id/processingBtn"
+            android:text="Processing"
+            android:textColor="#FFFFFF"
+            android:background="#2196F3"
+            android:padding="10dp"
+            android:layout_marginStart="8dp"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"/>
+
+        <Button
+            android:id="@+id/dispatchBtn"
+            android:text="Dispatch"
+            android:textColor="#FFFFFF"
+            android:background="#FF9800"
+            android:padding="10dp"
+            android:layout_marginStart="8dp"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"/>
+
+        <Button
+            android:id="@+id/deliveredBtn"
+            android:text="Delivered"
+            android:textColor="#FFFFFF"
+            android:background="#4CAF50"
+            android:padding="10dp"
+            android:layout_marginStart="8dp"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"/>
+
+        <!-- ✅ FINAL COMPLETED BUTTON (MISSING BEFORE) -->
+        <Button
+            android:id="@+id/completedBtn"
+            android:text="Completed"
+            android:textColor="#FFFFFF"
+            android:background="#2E7D32"
+            android:padding="10dp"
+            android:layout_marginStart="8dp"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"/>
+    </LinearLayout>
+
+</LinearLayout>

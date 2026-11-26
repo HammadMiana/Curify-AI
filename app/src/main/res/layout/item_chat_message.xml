@@ -1,0 +1,72 @@
+<?xml version="1.0" encoding="utf-8"?>
+<FrameLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content">
+
+    <!-- USER BUBBLE (RIGHT) -->
+    <LinearLayout
+        android:id="@+id/userBubble"
+        android:orientation="vertical"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:background="@drawable/bg_user_msg"
+        android:padding="10dp"
+        android:layout_gravity="end"
+        android:visibility="gone"
+        android:layout_margin="8dp">
+
+        <!-- USER ROLE -->
+        <TextView
+            android:id="@+id/userRole"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="USER"
+            android:textStyle="bold"
+            android:textSize="12sp"
+            android:textColor="#FFFFFF"
+            android:layout_marginBottom="4dp"/>
+
+        <!-- USER MESSAGE -->
+        <TextView
+            android:id="@+id/userText"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:textColor="#FFFFFF"
+            android:textSize="16sp" />
+
+    </LinearLayout>
+
+    <!-- AI BUBBLE (LEFT) -->
+    <LinearLayout
+        android:id="@+id/aiBubble"
+        android:orientation="vertical"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:background="@drawable/bg_ai_msg"
+        android:padding="10dp"
+        android:layout_gravity="start"
+        android:visibility="gone"
+        android:layout_margin="8dp">
+
+        <!-- AI ROLE -->
+        <TextView
+            android:id="@+id/aiRole"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="SAIMDOC AI"
+            android:textStyle="bold"
+            android:textSize="12sp"
+            android:textColor="#555555"
+            android:layout_marginBottom="4dp"/>
+
+        <!-- AI MESSAGE -->
+        <TextView
+            android:id="@+id/aiText"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:textColor="#000000"
+            android:textSize="16sp" />
+
+    </LinearLayout>
+
+</FrameLayout>

@@ -1,0 +1,80 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:padding="20dp"
+    android:background="#FFFFFF">
+
+    <!-- ADMIN HEADING -->
+    <TextView
+        android:id="@+id/textView22"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="Admin Panel"
+        android:textSize="28sp"
+        android:textStyle="bold"
+        android:textColor="#000000"
+        app:layout_constraintTop_toTopOf="parent"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintEnd_toEndOf="parent"
+        android:layout_marginTop="20dp"/>
+
+    <!-- MANAGE MEDICINE -->
+    <Button
+        android:id="@+id/managemed"
+        android:layout_width="0dp"
+        android:layout_height="55dp"
+        android:text="Manage Medicines"
+        android:textSize="18sp"
+        android:textColor="#FFFFFF"
+        android:backgroundTint="#199A8E"
+        app:layout_constraintTop_toBottomOf="@id/textView22"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintEnd_toEndOf="parent"
+        android:layout_marginTop="40dp"/>
+
+    <!-- MANAGE DOCTORS -->
+    <Button
+        android:id="@+id/managedoc"
+        android:layout_width="0dp"
+        android:layout_height="55dp"
+        android:text="Manage Doctors"
+        android:textSize="18sp"
+        android:textColor="#FFFFFF"
+        android:backgroundTint="#199A8E"
+        app:layout_constraintTop_toBottomOf="@id/managemed"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintEnd_toEndOf="parent"
+        android:layout_marginTop="25dp"/>
+
+    <!-- MANAGE ORDERS -->
+    <Button
+        android:id="@+id/manageorder"
+        android:layout_width="0dp"
+        android:layout_height="55dp"
+        android:text="Manage Orders"
+        android:textSize="18sp"
+        android:textColor="#FFFFFF"
+        android:backgroundTint="#199A8E"
+        app:layout_constraintTop_toBottomOf="@id/managedoc"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintEnd_toEndOf="parent"
+        android:layout_marginTop="25dp"/>
+
+    <!-- LOGOUT BUTTON -->
+    <Button
+        android:id="@+id/logoutad"
+        android:layout_width="0dp"
+        android:layout_height="55dp"
+        android:text="Logout"
+        android:textSize="18sp"
+        android:textColor="#FFFFFF"
+        android:backgroundTint="#F44336"
+        app:layout_constraintTop_toBottomOf="@id/manageorder"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintEnd_toEndOf="parent"
+        android:layout_marginTop="30dp"/>
+
+</androidx.constraintlayout.widget.ConstraintLayout>

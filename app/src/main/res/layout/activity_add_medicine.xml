@@ -1,0 +1,158 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:fillViewport="true"
+    android:background="#FFFFFF">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:padding="20dp">
+
+        <!-- Icon -->
+        <ImageView
+            android:id="@+id/medicon"
+            android:layout_width="150dp"
+            android:layout_height="150dp"
+            android:layout_gravity="center"
+            android:src="@drawable/add"
+            android:layout_marginBottom="10dp" />
+
+        <!-- Select Photo Button -->
+        <Button
+            android:id="@+id/btnSelectImage"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Select Photo"
+            android:textSize="16sp"
+            android:layout_gravity="center"
+            android:backgroundTint="#0D9AB6"
+            android:textColor="#FFF"
+            android:paddingHorizontal="20dp"
+            android:layout_marginBottom="20dp"/>
+
+        <!-- Medicine Name -->
+        <EditText
+            android:id="@+id/medname"
+            android:layout_width="match_parent"
+            android:layout_height="60dp"
+            android:background="@drawable/edit_text_rounded"
+            android:padding="14dp"
+            android:hint="Medicine Name"
+            android:textColor="#000"
+            android:textColorHint="#777"
+            android:layout_marginBottom="16dp" />
+
+        <!-- Weight -->
+        <EditText
+            android:id="@+id/medweight"
+            android:layout_width="match_parent"
+            android:layout_height="60dp"
+            android:background="@drawable/edit_text_rounded"
+            android:padding="14dp"
+            android:hint="Medicine Weight"
+            android:textColor="#000"
+            android:textColorHint="#777"
+            android:layout_marginBottom="16dp" />
+
+        <!-- Description -->
+        <EditText
+            android:id="@+id/meddesc"
+            android:layout_width="match_parent"
+            android:layout_height="60dp"
+            android:background="@drawable/edit_text_rounded"
+            android:padding="14dp"
+            android:hint="Medicine Description"
+            android:textColor="#000"
+            android:textColorHint="#777"
+            android:layout_marginBottom="16dp" />
+
+        <!-- Price -->
+        <EditText
+            android:id="@+id/medprice"
+            android:layout_width="match_parent"
+            android:layout_height="60dp"
+            android:background="@drawable/edit_text_rounded"
+            android:padding="14dp"
+            android:hint="Medicine Price"
+            android:inputType="number"
+            android:textColor="#000"
+            android:textColorHint="#777"
+            android:layout_marginBottom="16dp" />
+
+        <!-- Quantity -->
+        <EditText
+            android:id="@+id/medquantity"
+            android:layout_width="match_parent"
+            android:layout_height="60dp"
+            android:background="@drawable/edit_text_rounded"
+            android:padding="14dp"
+            android:hint="Medicine Quantity"
+            android:inputType="number"
+            android:textColor="#000"
+            android:textColorHint="#777"
+            android:layout_marginBottom="20dp" />
+
+        <!-- Medicine Type Label -->
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Select Medicine Type:"
+            android:textStyle="bold"
+            android:textSize="16sp"
+            android:layout_marginBottom="10dp"/>
+
+        <!-- Medicine Type Radio Buttons -->
+        <RadioGroup
+            android:id="@+id/medicineTypeRadioGroup"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="horizontal"
+            android:paddingHorizontal="10dp"
+            android:layout_marginBottom="25dp">
+
+            <RadioButton
+                android:id="@+id/rbTablet"
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:layout_weight="1"
+                android:text="Tablet" />
+
+            <RadioButton
+                android:id="@+id/rbSyrup"
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:layout_weight="1"
+                android:text="Syrup" />
+
+            <RadioButton
+                android:id="@+id/rbCapsule"
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:layout_weight="1"
+                android:text="Capsule" />
+
+            <RadioButton
+                android:id="@+id/rbInjection"
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:layout_weight="1"
+                android:text="Injection" />
+
+        </RadioGroup>
+
+        <!-- Add Button -->
+        <Button
+            android:id="@+id/addmed"
+            android:layout_width="match_parent"
+            android:layout_height="60dp"
+            android:text="Add Medicine"
+            android:textSize="18sp"
+            android:textColor="#FFF"
+            android:backgroundTint="#0D9AB6" />
+
+    </LinearLayout>
+
+</ScrollView>

@@ -1,0 +1,171 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="#FFFFFF"
+    android:fillViewport="true">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:padding="20dp">
+
+        <!-- Doctor Image -->
+        <ImageView
+            android:id="@+id/imgDoctor"
+            android:layout_width="150dp"
+            android:layout_height="150dp"
+            android:layout_gravity="center"
+            android:src="@drawable/add"
+            android:background="#EDEDED"
+            android:padding="12dp"
+            android:layout_marginBottom="12dp" />
+
+        <!-- Change Photo Button -->
+        <Button
+            android:id="@+id/btnSelectImage"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Change Photo"
+            android:backgroundTint="#0D9AB6"
+            android:textColor="#FFFFFF"
+            android:layout_gravity="center"
+            android:layout_marginBottom="20dp"/>
+
+        <!-- Name -->
+        <EditText
+            android:id="@+id/etName"
+            android:layout_width="match_parent"
+            android:layout_height="60dp"
+            android:background="@drawable/edit_text_rounded"
+            android:padding="14dp"
+            android:hint="Doctor Name"
+            android:textColor="#000"
+            android:textColorHint="#777"
+            android:layout_marginBottom="14dp"/>
+
+        <!-- Age -->
+        <EditText
+            android:id="@+id/etAge"
+            android:layout_width="match_parent"
+            android:layout_height="60dp"
+            android:background="@drawable/edit_text_rounded"
+            android:padding="14dp"
+            android:hint="Age"
+            android:inputType="number"
+            android:textColor="#000"
+            android:textColorHint="#777"
+            android:layout_marginBottom="14dp"/>
+
+        <!-- Gender -->
+        <EditText
+            android:id="@+id/etGender"
+            android:layout_width="match_parent"
+            android:layout_height="60dp"
+            android:background="@drawable/edit_text_rounded"
+            android:padding="14dp"
+            android:hint="Gender (Male / Female)"
+            android:textColor="#000"
+            android:textColorHint="#777"
+            android:layout_marginBottom="14dp"/>
+
+        <!-- Qualification -->
+        <EditText
+            android:id="@+id/etQualification"
+            android:layout_width="match_parent"
+            android:layout_height="60dp"
+            android:background="@drawable/edit_text_rounded"
+            android:padding="14dp"
+            android:hint="Qualification"
+            android:textColor="#000"
+            android:textColorHint="#777"
+            android:layout_marginBottom="14dp"/>
+
+        <!-- Specialization -->
+        <EditText
+            android:id="@+id/etSpecialization"
+            android:layout_width="match_parent"
+            android:layout_height="60dp"
+            android:background="@drawable/edit_text_rounded"
+            android:padding="14dp"
+            android:hint="Specialization"
+            android:textColor="#000"
+            android:textColorHint="#777"
+            android:layout_marginBottom="14dp"/>
+
+        <!-- Start Time -->
+        <EditText
+            android:id="@+id/etStartTime"
+            android:layout_width="match_parent"
+            android:layout_height="60dp"
+            android:background="@drawable/edit_text_rounded"
+            android:padding="14dp"
+            android:hint="Available From"
+            android:textColor="#000"
+            android:textColorHint="#777"
+            android:layout_marginBottom="14dp"/>
+
+        <!-- End Time -->
+        <EditText
+            android:id="@+id/etEndTime"
+            android:layout_width="match_parent"
+            android:layout_height="60dp"
+            android:background="@drawable/edit_text_rounded"
+            android:padding="14dp"
+            android:hint="Available Until"
+            android:textColor="#000"
+            android:textColorHint="#777"
+            android:layout_marginBottom="14dp"/>
+
+        <!-- Hospital -->
+        <EditText
+            android:id="@+id/etHospital"
+            android:layout_width="match_parent"
+            android:layout_height="60dp"
+            android:background="@drawable/edit_text_rounded"
+            android:padding="14dp"
+            android:hint="Hospital Name"
+            android:textColor="#000"
+            android:textColorHint="#777"
+            android:layout_marginBottom="14dp"/>
+
+        <!-- Fee -->
+        <EditText
+            android:id="@+id/etFee"
+            android:layout_width="match_parent"
+            android:layout_height="60dp"
+            android:background="@drawable/edit_text_rounded"
+            android:padding="14dp"
+            android:hint="Consultation Fee"
+            android:inputType="numberDecimal"
+            android:textColor="#000"
+            android:textColorHint="#777"
+            android:layout_marginBottom="14dp"/>
+
+        <!-- Email -->
+        <EditText
+            android:id="@+id/etEmail"
+            android:layout_width="match_parent"
+            android:layout_height="60dp"
+            android:background="@drawable/edit_text_rounded"
+            android:padding="14dp"
+            android:hint="Email"
+            android:inputType="textEmailAddress"
+            android:textColor="#000"
+            android:textColorHint="#777"
+            android:layout_marginBottom="22dp"/>
+
+        <!-- Update Button -->
+        <Button
+            android:id="@+id/btnUpdateDoctor"
+            android:layout_width="match_parent"
+            android:layout_height="60dp"
+            android:text="Update Doctor"
+            android:textSize="18sp"
+            android:textColor="#FFFFFF"
+            android:backgroundTint="#1F8A70" />
+
+    </LinearLayout>
+
+</ScrollView>

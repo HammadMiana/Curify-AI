@@ -1,0 +1,192 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="#FFFFFF"
+    android:fillViewport="true">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:padding="20dp">
+
+        <!-- TITLE -->
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Add Doctor"
+            android:textSize="24sp"
+            android:textStyle="bold"
+            android:textColor="#000000"
+            android:layout_gravity="center_horizontal" />
+
+        <!-- DOCTOR IMAGE -->
+        <ImageView
+            android:id="@+id/imgDoctor"
+            android:layout_width="150dp"
+            android:layout_height="150dp"
+            android:layout_gravity="center"
+            android:src="@drawable/add"
+            android:background="#EEEEEE"
+            android:padding="10dp"
+            android:layout_marginTop="20dp" />
+
+        <!-- Select Image Button -->
+        <Button
+            android:id="@+id/btnSelectImage"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Select Photo"
+            android:layout_gravity="center_horizontal"
+            android:layout_marginTop="10dp" />
+
+        <!-- Doctor Name -->
+        <EditText
+            android:id="@+id/etName"
+            android:layout_width="match_parent"
+            android:layout_height="60dp"
+            android:background="@drawable/edit_text_rounded"
+            android:padding="14dp"
+            android:hint="Doctor Name"
+            android:textColor="#000"
+            android:textColorHint="#777"
+            android:layout_marginTop="20dp" />
+
+        <!-- Email -->
+        <EditText
+            android:id="@+id/etEmail"
+            android:layout_width="match_parent"
+            android:layout_height="60dp"
+            android:background="@drawable/edit_text_rounded"
+            android:padding="14dp"
+            android:hint="Doctor Email"
+            android:inputType="textEmailAddress"
+            android:textColor="#000"
+            android:textColorHint="#777"
+            android:layout_marginTop="16dp" />
+
+        <!-- Password -->
+        <EditText
+            android:id="@+id/etPassword"
+            android:layout_width="match_parent"
+            android:layout_height="60dp"
+            android:background="@drawable/edit_text_rounded"
+            android:padding="14dp"
+            android:hint="Doctor Password"
+            android:inputType="textPassword"
+            android:textColor="#000"
+            android:textColorHint="#777"
+            android:layout_marginTop="16dp" />
+
+        <!-- Age -->
+        <EditText
+            android:id="@+id/etAge"
+            android:layout_width="match_parent"
+            android:layout_height="60dp"
+            android:background="@drawable/edit_text_rounded"
+            android:padding="14dp"
+            android:hint="Age"
+            android:inputType="number"
+            android:textColor="#000"
+            android:textColorHint="#777"
+            android:layout_marginTop="16dp" />
+
+        <!-- Gender -->
+        <EditText
+            android:id="@+id/etGender"
+            android:layout_width="match_parent"
+            android:layout_height="60dp"
+            android:background="@drawable/edit_text_rounded"
+            android:padding="14dp"
+            android:hint="Gender (Male / Female)"
+            android:textColor="#000"
+            android:textColorHint="#777"
+            android:layout_marginTop="16dp" />
+
+        <!-- Qualification -->
+        <EditText
+            android:id="@+id/etQualification"
+            android:layout_width="match_parent"
+            android:layout_height="60dp"
+            android:background="@drawable/edit_text_rounded"
+            android:padding="14dp"
+            android:hint="Qualification (MBBS, FCPS...)"
+            android:textColor="#000"
+            android:textColorHint="#777"
+            android:layout_marginTop="16dp" />
+
+        <!-- Specialization -->
+        <EditText
+            android:id="@+id/etSpecialization"
+            android:layout_width="match_parent"
+            android:layout_height="60dp"
+            android:background="@drawable/edit_text_rounded"
+            android:padding="14dp"
+            android:hint="Specialization (Cardiologist...)"
+            android:textColor="#000"
+            android:textColorHint="#777"
+            android:layout_marginTop="16dp" />
+
+        <!-- Available From -->
+        <EditText
+            android:id="@+id/etStartTime"
+            android:layout_width="match_parent"
+            android:layout_height="60dp"
+            android:background="@drawable/edit_text_rounded"
+            android:padding="14dp"
+            android:hint="Available From"
+            android:textColor="#000"
+            android:textColorHint="#777"
+            android:layout_marginTop="16dp" />
+
+        <!-- Available Until -->
+        <EditText
+            android:id="@+id/etEndTime"
+            android:layout_width="match_parent"
+            android:layout_height="60dp"
+            android:background="@drawable/edit_text_rounded"
+            android:padding="14dp"
+            android:hint="Available Until"
+            android:textColor="#000"
+            android:textColorHint="#777"
+            android:layout_marginTop="16dp" />
+
+        <!-- Hospital -->
+        <EditText
+            android:id="@+id/etHospital"
+            android:layout_width="match_parent"
+            android:layout_height="60dp"
+            android:background="@drawable/edit_text_rounded"
+            android:padding="14dp"
+            android:hint="Hospital Name"
+            android:textColor="#000"
+            android:textColorHint="#777"
+            android:layout_marginTop="16dp" />
+
+        <!-- Fee -->
+        <EditText
+            android:id="@+id/etFee"
+            android:layout_width="match_parent"
+            android:layout_height="60dp"
+            android:background="@drawable/edit_text_rounded"
+            android:padding="14dp"
+            android:hint="Consultation Fee"
+            android:inputType="number"
+            android:textColor="#000"
+            android:textColorHint="#777"
+            android:layout_marginTop="16dp" />
+
+        <!-- Add Button -->
+        <Button
+            android:id="@+id/btnAddDoctor"
+            android:layout_width="match_parent"
+            android:layout_height="60dp"
+            android:text="Add Doctor"
+            android:textColor="#FFFFFF"
+            android:textSize="18sp"
+            android:backgroundTint="#0D9AB6"
+            android:layout_marginTop="25dp" />
+
+    </LinearLayout>
+</ScrollView>

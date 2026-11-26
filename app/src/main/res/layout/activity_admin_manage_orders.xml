@@ -1,0 +1,85 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical"
+    android:gravity="center"
+    android:padding="24dp"
+    android:background="#FFFFFF">
+
+    <!-- Title -->
+    <TextView
+        android:id="@+id/title"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="Manage Orders"
+        android:textSize="26sp"
+        android:textStyle="bold"
+        android:textColor="#1F8A70"
+        android:layout_marginBottom="40dp" />
+
+    <!-- Pending Orders Button -->
+    <Button
+        android:id="@+id/pendingOrdersBtn"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="Pending Orders"
+        android:textSize="18sp"
+        android:background="#1F8A70"
+        android:textColor="#FFFFFF"
+        android:padding="16dp"
+        android:layout_marginBottom="14dp"
+        android:backgroundTint="#1F8A70" />
+
+    <!-- Accepted Orders Button -->
+    <Button
+        android:id="@+id/acceptedOrdersBtn"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="Accepted Orders"
+        android:textSize="18sp"
+        android:background="#1F8A70"
+        android:textColor="#FFFFFF"
+        android:padding="16dp"
+        android:layout_marginBottom="14dp"
+        android:backgroundTint="#1F8A70" />
+
+    <!-- Dispatched Orders Button -->
+    <Button
+        android:id="@+id/dispatchedOrdersBtn"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="Dispatched Orders"
+        android:textSize="18sp"
+        android:background="#FF9800"
+        android:textColor="#FFFFFF"
+        android:padding="16dp"
+        android:layout_marginBottom="14dp"
+        android:backgroundTint="#FF9800" />
+
+    <!-- Delivered Orders Button -->
+    <Button
+        android:id="@+id/deliveredOrdersBtn"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="Delivered Orders"
+        android:textSize="18sp"
+        android:background="#2196F3"
+        android:textColor="#FFFFFF"
+        android:padding="16dp"
+        android:layout_marginBottom="14dp"
+        android:backgroundTint="#2196F3" />
+
+    <!-- Completed Orders Button -->
+    <Button
+        android:id="@+id/completedOrdersBtn"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="Completed Orders"
+        android:textSize="18sp"
+        android:background="#4CAF50"
+        android:textColor="#FFFFFF"
+        android:padding="16dp"
+        android:backgroundTint="#4CAF50" />
+
+</LinearLayout>
