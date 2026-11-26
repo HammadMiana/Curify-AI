@@ -13,11 +13,11 @@ android {
         viewBinding = true
         buildConfig = true
     }
-    namespace = "com.saim.curify"
+    namespace = "com.hammad.curify"
     compileSdk = 35
 
     defaultConfig {
-        applicationId = "com.saim.curify"
+        applicationId = "com.hammad.curify"
         minSdk = 26
         targetSdk = 35
         versionCode = 1

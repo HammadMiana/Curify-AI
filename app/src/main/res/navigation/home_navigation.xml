@@ -6,33 +6,33 @@
 
     <fragment
         android:id="@+id/item_medicine"
-        android:name="com.saim.curify.medicine.MedicineFragment"
+        android:name="com.hammad.curify.medicine.MedicineFragment"
         android:label="MedicineFragment" />
 
     <fragment
         android:id="@+id/item_doctors"
-        android:name="com.saim.curify.doctor.DoctorsFragment"
+        android:name="com.hammad.curify.doctor.DoctorsFragment"
         android:label="DoctorFragment" />
 
     <fragment
         android:id="@+id/item_profile"
-        android:name="com.saim.curify.profile.ProfileFragment"
+        android:name="com.hammad.curify.profile.ProfileFragment"
         android:label="ProfileFragment" />
 
     <fragment
         android:id="@+id/item_prescriptions"
-        android:name="com.saim.curify.medicine.prescription.PrescriptionsFragment"
+        android:name="com.hammad.curify.medicine.prescription.PrescriptionsFragment"
         android:label="Prescriptions" />
 
     <fragment
         android:id="@+id/item_home"
-        android:name="com.saim.curify.home.HomeFragment"
+        android:name="com.hammad.curify.home.HomeFragment"
         android:label="HomeFragment" />
 
     <!-- ✅ CHAT TAB NOW OPENS AI CHAT (SAFE) -->
     <fragment
         android:id="@+id/item_chat"
-        android:name="com.saim.curify.chat.AiChatFragment"
+        android:name="com.hammad.curify.chat.AiChatFragment"
         android:label="AI Chat" />
 
 </navigation>

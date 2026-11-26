@@ -29,42 +29,42 @@
             android:name=".MyCart"
             android:exported="false" />
         <activity
-            android:name="com.saim.AdminModule.AdminUADMedicine"
+            android:name="com.hammad.AdminModule.AdminUADMedicine"
             android:exported="false" />
         <activity
-            android:name="com.saim.AdminModule.AdminManageMedicine"
+            android:name="com.hammad.AdminModule.AdminManageMedicine"
             android:exported="false" />
         <activity
-            android:name="com.saim.AdminModule.AdminMainScreen"
+            android:name="com.hammad.AdminModule.AdminMainScreen"
             android:exported="false" />
         <activity
-            android:name="com.saim.MedicalStoreModule.MedicineDetailActivity"
+            android:name="com.hammad.MedicalStoreModule.MedicineDetailActivity"
             android:exported="false" />
         <activity
-            android:name="com.saim.MedicalStoreModule.AddMedicine"
+            android:name="com.hammad.MedicalStoreModule.AddMedicine"
             android:exported="false" />
         <activity
-            android:name="com.saim.AdminModule.AdminManageDoctors"
+            android:name="com.hammad.AdminModule.AdminManageDoctors"
             android:exported="false"/>
         <activity
-            android:name="com.saim.AdminModule.AdminManageOrders"
+            android:name="com.hammad.AdminModule.AdminManageOrders"
             android:exported="false"/>
 
-        <activity android:name="com.saim.AdminModule.AdminDoctorIntroActivity" />
-        <activity android:name="com.saim.AdminModule.AdminDoctorListActivity" />
-        <activity android:name="com.saim.DoctorModule.DoctorDashboard" />
-        <activity android:name="com.saim.AdminModule.AdminUpdateDoctorActivity" />
-        <activity android:name="com.saim.UserModule.BookAppointmentActivity" />
-        <activity android:name="com.saim.UserModule.DoctorDetailActivity" />
-        <activity android:name="com.saim.UserModule.UserAppointmentsActivity" />
-        <activity android:name="com.saim.curify.admin.AdminOrderDetailsActivity" />
-        <activity android:name="com.saim.UserModule.MyOrdersActivity" />
-        <activity android:name="com.saim.AdminModule.PendingOrdersActivity" />
-        <activity android:name="com.saim.AdminModule.AcceptedOrdersActivity" />
-        <activity android:name="com.saim.curify.chat.ChatHostActivity" />
-        <activity android:name="com.saim.AdminModule.DispatchedOrdersActivity"/>
-        <activity android:name="com.saim.AdminModule.DeliveredOrdersActivity"/>
-        <activity android:name="com.saim.AdminModule.CompletedOrdersActivity"/>
+        <activity android:name="com.hammad.AdminModule.AdminDoctorIntroActivity" />
+        <activity android:name="com.hammad.AdminModule.AdminDoctorListActivity" />
+        <activity android:name="com.hammad.DoctorModule.DoctorDashboard" />
+        <activity android:name="com.hammad.AdminModule.AdminUpdateDoctorActivity" />
+        <activity android:name="com.hammad.UserModule.BookAppointmentActivity" />
+        <activity android:name="com.hammad.UserModule.DoctorDetailActivity" />
+        <activity android:name="com.hammad.UserModule.UserAppointmentsActivity" />
+        <activity android:name="com.hammad.curify.admin.AdminOrderDetailsActivity" />
+        <activity android:name="com.hammad.UserModule.MyOrdersActivity" />
+        <activity android:name="com.hammad.AdminModule.PendingOrdersActivity" />
+        <activity android:name="com.hammad.AdminModule.AcceptedOrdersActivity" />
+        <activity android:name="com.hammad.curify.chat.ChatHostActivity" />
+        <activity android:name="com.hammad.AdminModule.DispatchedOrdersActivity"/>
+        <activity android:name="com.hammad.AdminModule.DeliveredOrdersActivity"/>
+        <activity android:name="com.hammad.AdminModule.CompletedOrdersActivity"/>
 
 
         <activity
@@ -72,10 +72,10 @@
             android:exported="false" />
 
         <activity
-            android:name="com.saim.MedicalStoreModule.UpdateMedicine"
+            android:name="com.hammad.MedicalStoreModule.UpdateMedicine"
             android:exported="false" />
         <activity
-            android:name="com.saim.MedicalStoreModule.MedicineDetails"
+            android:name="com.hammad.MedicalStoreModule.MedicineDetails"
             android:exported="false" />
         <activity
             android:name=".payment.AddedPaymentMethod"
@@ -91,13 +91,13 @@
             android:exported="false" />
         
         <activity
-            android:name="com.saim.AuthenticationModule.Forgetpassword"
+            android:name="com.hammad.AuthenticationModule.Forgetpassword"
             android:exported="false" />
         <activity
-            android:name="com.saim.AuthenticationModule.SignupActivity"
+            android:name="com.hammad.AuthenticationModule.SignupActivity"
             android:exported="false" />
         <activity
-            android:name="com.saim.AuthenticationModule.LoginActivity"
+            android:name="com.hammad.AuthenticationModule.LoginActivity"
             android:exported="false" />
         <activity
             android:name=".splash.SplashActivity"
